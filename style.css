@@ -400,8 +400,8 @@ a {
   }
 
   .hero-texto h1 {
-    font-size: 56px;
-    line-height: 60px;
+    font-size: clamp(44px, 2.6vw + 25px, 56px);
+    line-height: 1.12;
   }
 
   .hero-btns {
@@ -426,6 +426,17 @@ a {
   .btn-mobile {
     display: flex;
     order: 1;
+  }
+}
+
+@media (max-width: 1023px) {
+  .hero {
+    align-items: flex-start;
+  }
+
+  .hero-btn-ventas {
+    padding: 10px 12px;
+    letter-spacing: -0.01em;
   }
 }
 
